@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+venv/
+
+# Cache
+__pycache__/
+*.pyc
+
+# LangChain vector stores and data
+vector_store*/
+data/
+*.pdf
+
+# IDEs
+.vscode/
+.idea/
